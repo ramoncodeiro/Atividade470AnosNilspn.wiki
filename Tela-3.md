@@ -1,0 +1,4 @@
+![image](https://github.com/ramoncodeiro/Atividade470AnosNilspn/assets/160085973/bc1b8c71-0aee-4188-8eaf-c8b4630e091f)
+
+Agora, ao selecionar um dos portos, abre-se uma tela que mostra uma descrição detalhada do porto selecionado, em lista encontram-se as informações necessárias para entender o funcionamento do porto selecionado, ao clicar na primeira ela se abre, mostrando uma text com a história do porto.
+Já, ao clicar no segundo item, abre-se um mapa interativo com a localização do porto selecionado. O terceiro abre um container com a text mostrando as formas possíveis de contato com o porto. Ao clicar no quarto torna-se possível ver o horário de funcionamento e valores de uso para diferentes serviços no porto. Por fim o quinto abre-se para dar espaço a um formulário de avaliação do porto. E no canto inferior direito encontra-se um botão que retorna para a página inicial.
