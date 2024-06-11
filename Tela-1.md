@@ -1,0 +1,3 @@
+![image](https://github.com/ramoncodeiro/Atividade470AnosNilspn/assets/160085973/16762ca7-6410-4871-8405-1b57d3351db3)
+Nessa primeira tela, utilizamos a cor azul para remeter ao mar e diretamente aos portos da região litorânea de São Paulo, que é o tema da aplicação. Percebe-se imediatamente a possibilidade de pesquisar durante o repositório do aplicativo, podendo-se também, usar os filtros caso precise-se de uma pesquisa avançada.
+Há um carrossel com imagens dos principais portos logo abaixo. Além disso, os cinco botões em lista levam a diferentes partes da plataforma. No canto inferior esquerdo está um pop-up, que abre para uma seleção dos portos por sua localização.
